@@ -1,16 +1,16 @@
 {
     "description": "The Microsoft Build of OpenJDK is a no-cost long-term supported distribution and Microsoft's way to collaborate and contribute to the Java ecosystem.",
     "homepage": "https://www.microsoft.com/openjdk/",
-    "version": "25.0.4.1",
+    "version": "25.0.5.1-1",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.4.1-windows-x64.zip",
-            "hash": "3c9099e60a82e17f5847052f50f3b107bfc1d32b366e1a20adbd1d0f303760e7"
+            "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-1-windows-x64.zip",
+            "hash": "0c5f4cbd780990d48727d7b65a7be042936548938b286587748f1c71415cf8ee"
         },
         "arm64": {
-            "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.4.1-windows-aarch64.zip",
-            "hash": "7118ce03f24d4460c5d4ccaae03a2c695a83cd3e48686fe9bbf3b34166dce588"
+            "url": "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-1-windows-aarch64.zip",
+            "hash": "7d1489ade6ba540211efe5a288c73e8315584d5023da1d2a341428ad15640c9c"
         }
     },
     "extract_to": "tmp",

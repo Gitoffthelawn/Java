@@ -1,19 +1,19 @@
 {
     "description": "Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK)",
     "homepage": "https://aws.amazon.com/corretto/",
-    "version": "11.0.32.10.1",
+    "version": "11.0.33.1.1",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://corretto.aws/downloads/resources/11.0.32.10.1/amazon-corretto-11.0.32.10.1-windows-x64-jdk.zip",
-            "hash": "9f8124aca6b8c3a26226e66730458a46fed2e729097010d574c649b5ac10f89a"
+            "url": "https://corretto.aws/downloads/resources/11.0.33.1.1/amazon-corretto-11.0.33.1.1-windows-x64-jdk.zip",
+            "hash": "a14687cfc240373b36277d354484ab36a45f7e604f345e7b977b21143c6e9775"
         },
         "32bit": {
-            "url": "https://corretto.aws/downloads/resources/11.0.32.10.1/amazon-corretto-11.0.32.10.1-windows-x86-jdk.zip",
-            "hash": "f6c654f96d498739d214f86df63ff947d4796fd350e03c3365f9630988c14bd7"
+            "url": "https://corretto.aws/downloads/resources/11.0.33.1.1/amazon-corretto-11.0.33.1.1-windows-x86-jdk.zip",
+            "hash": "a141c0c0c5aea2c197f1380de1fabebca4298463c5f8d7d0745b37f536a95c85"
         }
     },
-    "extract_dir": "jdk11.0.32_10",
+    "extract_dir": "jdk11.0.33_1",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"

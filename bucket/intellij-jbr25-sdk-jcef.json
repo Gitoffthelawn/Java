@@ -1,18 +1,18 @@
 {
-    "version": "25.0.4.1-b583.48",
+    "version": "25.0.5.0.3-b700.17",
     "homepage": "https://github.com/JetBrains/JetBrainsRuntime",
     "description": "A fork of OpenJDK that supports enhanced class redefinition (DCEVM), features optional JCEF, a framework for embedding Chromium-based browsers, includes a number of improvements in font rendering, keyboards support, windowing/focus subsystems, HiDPI, accessibility, and performance, provides better desktop integration and bugfixes not yet present in OpenJDK.",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.4.1-windows-x64-b583.48.tar.gz",
-            "hash": "sha512:dfae1c13e0d621b20a26ec019c9330f5a549d91881ee2743dd863316db76eb7db037faa2efdf97a5aff999c088830e779d1023ebe3a672da7da34099ed5f1dd2",
-            "extract_dir": "jbrsdk_jcef-25.0.4.1-windows-x64-b583.48"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.0.3-windows-x64-b700.17.tar.gz",
+            "hash": "sha512:7ecbcdcd8465addd53f09cbe7a44e9d747e5136a1b3cabb707cba6704873bd03d6eb943c26f7a722247b6c02161ddbf088eed0f5c450ec827a4916f5e79ace54",
+            "extract_dir": "jbrsdk_jcef-25.0.5.0.3-windows-x64-b700.17"
         },
         "arm64": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.4.1-windows-aarch64-b583.48.tar.gz",
-            "hash": "sha512:9cefe7e7e3cd2c6987ab57cebe56a898be41160aa5a9f690c4b9d1fe9444a13eb6f60f1a59f7191adf8279f5ee16a10c07056199d90c412f3bd91e194b53fa85",
-            "extract_dir": "jbrsdk_jcef-25.0.4.1-windows-aarch64-b583.48"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.0.3-windows-aarch64-b700.17.tar.gz",
+            "hash": "sha512:3effa9c91589caf19dd0351a89ba594b0eefae50066e20f9fbfb4e4fe517685eb0c091846b34db4e710c6613aaab60e48b4fc1008fa8ca5457ab5c41c73ef5c2",
+            "extract_dir": "jbrsdk_jcef-25.0.5.0.3-windows-aarch64-b700.17"
         }
     },
     "env_set": {

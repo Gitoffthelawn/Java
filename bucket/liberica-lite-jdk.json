@@ -1,19 +1,19 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "26.0.2.1-1",
+    "version": "27.0.1.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1%2B1/bellsoft-jdk26.0.2.1%2B1-windows-amd64-lite.zip",
-            "hash": "sha1:0180dfa7bfb974f1277b1ba29c583f6912b1c5ef"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jdk27.0.1.1%2B5-windows-amd64-lite.zip",
+            "hash": "sha1:2bc0b11e3ada813d6f860a5ee1d8c4078e127c66"
         },
         "arm64": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1%2B1/bellsoft-jdk26.0.2.1%2B1-windows-aarch64-lite.zip",
-            "hash": "sha1:9613ceca148e6dc5e51f11fed8dd372451ba184b"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jdk27.0.1.1%2B5-windows-aarch64-lite.zip",
+            "hash": "sha1:55ce04405cd8336d014a261ae6d67aa4abb2acf0"
         }
     },
-    "extract_dir": "jdk-26.0.2.1-lite",
+    "extract_dir": "jdk-27.0.1.1-lite",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"
