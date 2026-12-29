@@ -1,13 +1,13 @@
 {
     "description": "High-performance, embeddable, polyglot Virtual Machine for JVM-langs (Java, Scala, Kotlin), JavaScript/NodeJS, Python, Ruby, R, and LLVM-langs (C, C++, Rust)",
-    "version": "25i7-25.0.5.1-ea.03",
+    "version": "25i7-25.0.5.1-ea.04",
     "homepage": "https://www.graalvm.org/",
     "license": {
         "identifier": "Freeware",
         "url": "https://www.oracle.com/downloads/licenses/graal-free-license.html"
     },
-    "url": "https://github.com/graalvm/oracle-graalvm-ea-builds/releases/download/jdk-25i7-25.0.5.1-ea.03/graalvm-jdk-25i7-25.0.5.1-ea.03_windows-x64_bin.zip",
-    "hash": "3f86b6fceac9df659d33800a5fcc4a297b85770b30b74656743192613a3ee907",
+    "url": "https://github.com/graalvm/oracle-graalvm-ea-builds/releases/download/jdk-25i7-25.0.5.1-ea.04/graalvm-jdk-25i7-25.0.5.1-ea.04_windows-x64_bin.zip",
+    "hash": "26df5c5483e40d8b1e4809dee1997e5c2de38cfdec9f16b045e42c8d0effc703",
     "extract_to": "tmp",
     "installer": {
         "script": [
